@@ -213,7 +213,7 @@ export function CellarApp({ firstName, lastName, email, initialData, view = "cel
       </div>
     </header>
 
-    <main className="cellar-main">
+    <main className="cellar-main cellar-page-enter">
       {view === "history" ? <GlobalHistory data={data} query={query} onClear={() => setQuery("")} /> : <>
       {!normalizedQuery && <div className="cellar-overview"><section className="cellar-stats" aria-labelledby="stats-title">
         <h1 id="stats-title">Statistiques</h1><p className="cellar-stats__period">Entrées et sorties du 1er janvier au 31 décembre {data.stats.year}</p>
